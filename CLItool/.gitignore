@@ -1,0 +1,12 @@
+# Build
+sys
+*.o
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Temporary
+*.out
